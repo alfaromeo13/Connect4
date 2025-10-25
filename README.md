@@ -1,2 +1,3 @@
-![Alt text](./My bot vs online AI.png)
+![Alt text](./My%20bot%20vs%20online%20AI.png)
+
 
